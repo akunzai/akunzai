@@ -9,7 +9,7 @@
 
 🌏 Developer lives in Taipei.
 
-I wander across ecosystems — .NET, Java, PHP, Rust, Shells, TypeScript — not because I master them all, but because the problem always leads the way.
+I wander across ecosystems — .NET, Java, PHP, Rust, Go, TypeScript, Shells — not because I master them all, but because the problem always leads the way.
 
 🌿 Open source is my practice. Every repository here is a note left on the path.
 
